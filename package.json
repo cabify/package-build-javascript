@@ -38,7 +38,7 @@
     "@rollup/plugin-image": "^3.0.3",
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^8.0.0",
     "minimist": "^1.2.8",
     "node-typescript-compiler": "^3.0.0",
     "rollup": "^4.61.0",
